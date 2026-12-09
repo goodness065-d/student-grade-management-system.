@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Grade Management System</h1>
+        <p>Manage student scores and academic performance</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Add Student Result</h2>
+
+            <form id="studentForm">
+                <input type="text" id="studentName"
+                    placeholder="Student Name" required>
+
+                <input type="text" id="matricNumber"
+                    placeholder="Matric Number" required>
+
+                <input type="number" id="score"
+                    placeholder="Score (0-100)" min="0" max="100" required>
+
+                <button type="submit">Add Result</button>
+            </form>
+        </section>
+
+        <section class="statistics">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Score</h3>
+                <p id="averageScore">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Passed</h3>
+                <p id="passedStudents">0</p>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <h2>Student Results</h2>
+
+            <input type="text" id="searchInput"
+                placeholder="Search student...">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Matric Number</th>
+                            <th>Score</th>
+                            <th>Grade</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsTable"></tbody>
+                </table>
+            </div>
+
+            <button id="exportBtn">Export Results (CSV)</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student Grade Management System | Developed by Ajiga Goodness</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
